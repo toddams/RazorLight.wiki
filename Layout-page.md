@@ -39,4 +39,4 @@ string result = engine.Parse("folder1/Test.cshtml", model)
 ````
 
 ````engine.Parse()```` takes 2 parameters - a key of the template and the model. While parsing physical files, a key - is a relative path to your template file. 
-In order to set a layout - set a key of the layout page inside your template.
+In order to set a layout you must set a key of the layout page inside your template.
