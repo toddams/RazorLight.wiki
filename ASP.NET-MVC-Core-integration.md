@@ -1,3 +1,5 @@
+RazorLight.MVC package enables you to use @inject directive to inject services to your templates from ASP.NET MVC Core IOC container
+
 - **Add package**
 
     ````Install-Package RazorLight.MVC````
