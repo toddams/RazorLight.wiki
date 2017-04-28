@@ -17,7 +17,7 @@ Your template may contain common parts which remains the same throughout other t
 ````Html
 @model MyTestViewModel
 @{
-    Layout = "_Layout.cshtml"
+    Layout = "_Layout.cshtml";
 }
 
 <div>Hello @Model.Name</div>
