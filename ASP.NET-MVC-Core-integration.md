@@ -1,3 +1,5 @@
+(!) This topic is for RazorLight 1.x.  It does not apply to RazorLight 2.y
+
 RazorLight.MVC package enables you to use @inject directive to inject services to your templates from ASP.NET MVC Core IOC container
 
 - **Add package**
