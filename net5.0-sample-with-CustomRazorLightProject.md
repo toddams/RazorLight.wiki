@@ -59,10 +59,10 @@ namespace razorengine_netcore
     {
         public Dictionary<string, string> Items { get; } = new Dictionary<string, string>();
 
-        public override async Task<RazorLightProjectItem> GetItemAsync(string templateKey)
+        public override Task<RazorLightProjectItem> GetItemAsync(string templateKey)
         {
             var template = Items[templateKey];
-            return new CustomRazorLightProjectItem(templateKey, template);
+            return Task.FromResult<RazorLightProjectItem>(new CustomRazorLightProjectItem(templateKey, template));
         }
 
         public override Task<IEnumerable<RazorLightProjectItem>> GetImportsAsync(string templateKey)
