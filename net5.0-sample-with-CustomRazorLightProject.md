@@ -18,9 +18,15 @@ namespace razorengine_netcore
         {
             var project = new CustomRazorLightProject();
 
+            var excludeAssembliesNames = new string[]
+            {
+                typeof(System.IO.File).Assembly.FullName
+            };
+
             var engine = new RazorLightEngineBuilder()
                 .UseProject(project)
                 .SetOperatingAssembly(typeof(ViewModel).Assembly)
+                .ExcludeAssemblies(excludeAssembliesNames) // To prevent @using System.IO @{{File.WriteAllText(@\"{filePath}\", \"DATA\");}} in template
                 .UseMemoryCachingProvider()
                 .Build();
 
